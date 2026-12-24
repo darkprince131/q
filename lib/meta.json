@@ -1,0 +1,26 @@
+{
+ "home": {
+  "title": "Qudragen Consultancy - IT, Cybersecurity & Cloud Experts",
+  "description": "Qudragen Consultancy delivers enterprise IT infrastructure, cloud solutions, and cybersecurity services across India."
+ },
+ "about": {
+  "title": "About | Qudragen",
+  "description": "Learn how Qudragen empowers organizations with digital transformation through leadership in IT, security, manpower and education."
+ },
+ "partners": {
+  "title": "Partners | Qudragen",
+  "description": "Explore Qudragen’s ecosystem of strategic technology, security, and education partners driving digital transformation."
+ },
+ "blog": {
+  "title": "Blog | Qudragen",
+  "description": ""
+ },
+ "resource-center": {
+  "title": "Resource Center",
+  "description": ""
+ },
+ "contact": {
+  "title": "Contact | Qudragen",
+  "description": "Reach out to Qudragen for IT support, cybersecurity, cloud, manpower or training, based in Bhubaneswar, serving Pan-India."
+ }
+}

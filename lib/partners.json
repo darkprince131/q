@@ -1,0 +1,170 @@
+[
+ {
+  "name": "AWS",
+  "slug": "aws",
+  "w": 401,
+  "h": 240,
+  "url": "https://aws.amazon.com/"
+ },
+ {
+  "name": "Zoho",
+  "slug": "zoho",
+  "w": 480,
+  "h": 207,
+  "url": "https://www.zoho.com/"
+ },
+ {
+  "name": "Fortinet",
+  "slug": "fortinet",
+  "w": 480,
+  "h": 55,
+  "url": "https://www.fortinet.com/"
+ },
+ {
+  "name": "Sophos",
+  "slug": "sophos",
+  "w": 480,
+  "h": 81,
+  "url": "https://www.sophos.com/"
+ },
+ {
+  "name": "APC",
+  "slug": "apc",
+  "w": 480,
+  "h": 228,
+  "url": "https://www.apc.com/"
+ },
+ {
+  "name": "D-Link",
+  "slug": "d-link",
+  "w": 480,
+  "h": 97,
+  "url": "https://www.dlink.com/in/en"
+ },
+ {
+  "name": "Cisco",
+  "slug": "cisco",
+  "w": 455,
+  "h": 240,
+  "url": "https://www.cisco.com/"
+ },
+ {
+  "name": "VMware",
+  "slug": "vmware",
+  "w": 480,
+  "h": 73,
+  "url": "https://www.vmware.com/"
+ },
+ {
+  "name": "Samsung",
+  "slug": "samsung",
+  "w": 480,
+  "h": 74,
+  "url": "https://www.samsung.com/in/"
+ },
+ {
+  "name": "Microsoft",
+  "slug": "microsoft",
+  "w": 480,
+  "h": 103,
+  "url": "https://www.microsoft.com/en-in/"
+ },
+ {
+  "name": "Trend Micro",
+  "slug": "trend-micro",
+  "w": 480,
+  "h": 162,
+  "url": "https://www.trendmicro.com/en_in/business.html"
+ },
+ {
+  "name": "Ruckus",
+  "slug": "ruckus",
+  "w": 372,
+  "h": 141,
+  "url": "https://www.ruckusnetworks.com/"
+ },
+ {
+  "name": "Palo Alto",
+  "slug": "palo-alto",
+  "w": 480,
+  "h": 163,
+  "url": "https://www.paloaltonetworks.com/"
+ },
+ {
+  "name": "Juniper Networks",
+  "slug": "juniper-networks",
+  "w": 480,
+  "h": 131,
+  "url": "https://www.juniper.net/"
+ },
+ {
+  "name": "Microsoft Azure",
+  "slug": "microsoft-azure",
+  "w": 480,
+  "h": 139,
+  "url": "https://azure.microsoft.com/en-in"
+ },
+ {
+  "name": "Dell EMC",
+  "slug": "dell-emc",
+  "w": 480,
+  "h": 83,
+  "url": "https://www.dell.com/en-in"
+ },
+ {
+  "name": "Lenovo",
+  "slug": "lenovo",
+  "w": 480,
+  "h": 99,
+  "url": "https://www.lenovo.com/in/en/"
+ },
+ {
+  "name": "HPE",
+  "slug": "hpe",
+  "w": 480,
+  "h": 200,
+  "url": "https://www.hpe.com/"
+ },
+ {
+  "name": "Office 365",
+  "slug": "office-365",
+  "w": 480,
+  "h": 105,
+  "url": "https://www.office.com/"
+ },
+ {
+  "name": "Honeywell",
+  "slug": "honeywell",
+  "w": 480,
+  "h": 85,
+  "url": "https://www.honeywell.com/"
+ },
+ {
+  "name": "Ubiquiti",
+  "slug": "ubiquiti",
+  "w": 317,
+  "h": 240,
+  "url": "https://ui.com/"
+ },
+ {
+  "name": "Aruba Networks",
+  "slug": "aruba-networks",
+  "w": 480,
+  "h": 234,
+  "url": "https://www.arubanetworks.com/"
+ },
+ {
+  "name": "Hikvision",
+  "slug": "hikvision",
+  "w": 480,
+  "h": 61,
+  "url": "https://www.hikvision.com/en/"
+ },
+ {
+  "name": "TP-Link",
+  "slug": "tp-link",
+  "w": 480,
+  "h": 181,
+  "url": "https://www.tp-link.com/in/"
+ }
+]

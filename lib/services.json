@@ -1,0 +1,510 @@
+[
+ {
+  "slug": "it-infrastructure",
+  "nav": "IT-Infrastructure",
+  "title": "IT Infrastructure Design & Implementation",
+  "homeTitle": "IT Infrastructure Design & Implementation",
+  "homeText": "QudraGen builds and optimizes robust IT infrastructures. Our CCIE-certified engineers ensure scalable, secure, and high-performing environments tailored to your goals.",
+  "intro": [
+   "At QudraGen, we believe a future-proof, resilient, and high-performing IT infrastructure is the foundation of every modern enterprise. Our Infrastructure Design & Implementation services are crafted by a team of senior-level engineers and CCIE-certified experts, who bring deep domain expertise in network architecture, server solutions, cloud integration, and digital transformation.",
+   "From initial consultation to deployment and continuous optimization, we ensure your infrastructure is not only robust and secure, but also aligned with your business vision, delivering long-term value and performance."
+  ],
+  "offersHeading": "What We Offer",
+  "groups": [
+   {
+    "title": null,
+    "items": [
+     {
+      "title": "Architecture Review & Design",
+      "text": "Comprehensive assessment of existing infrastructure and design of optimized, scalable, and secure architectures."
+     },
+     {
+      "title": "Network Infrastructure",
+      "text": "Design and implementation of enterprise-grade wired & wireless networks, including routing, switching, SD-WAN, and LAN/WAN optimization."
+     },
+     {
+      "title": "Virtualization & Containerization",
+      "text": "Implementation of virtualization platforms (VMware, Hyper-V) and container technologies (Docker, Kubernetes) for enhanced resource utilization."
+     },
+     {
+      "title": "Video Conferencing Solutions",
+      "text": "Deployment of complete video conferencing systems, ensuring high-definition video and reliable connectivity for seamless remote collaboration."
+     },
+     {
+      "title": "Performance Benchmarking & Optimization",
+      "text": "Identifying bottlenecks and fine-tuning systems for maximum efficiency and speed."
+     },
+     {
+      "title": "Solution Engineering",
+      "text": "Custom-tailored solutions for complex IT challenges, integrating best-of-breed technologies."
+     },
+     {
+      "title": "Server & Storage Solutions",
+      "text": "Deployment of high-performance server farms, storage arrays, and hybrid systems, ensuring speed, redundancy, and scalability."
+     },
+     {
+      "title": "Smart Classroom Solutions",
+      "text": "Designing technology-integrated learning spaces with interactive displays, AV systems, and connected environments, ideal for training, education, and collaboration."
+     },
+     {
+      "title": "Compliance Audits & Remediation",
+      "text": "Ensuring your infrastructure adheres to industry standards and regulatory requirements."
+     }
+    ]
+   }
+  ],
+  "benefits": [
+   {
+    "title": "Optimized Performance",
+    "text": "Achieve superior system speed, reliability, and responsiveness."
+   },
+   {
+    "title": "Cost Efficiency",
+    "text": "Optimize resource utilization and reduce operational expenditures through intelligent design."
+   },
+   {
+    "title": "Scalability & Future-Readiness",
+    "text": "Build an infrastructure that can effortlessly grow with your business needs."
+   },
+   {
+    "title": "Expert Guidance",
+    "text": "Leverage the deep expertise of CCIE-certified enterprise architects for strategic insights and hands-on support."
+   },
+   {
+    "title": "Enhanced Security",
+    "text": "Integrate security best practices from the ground up, reducing vulnerabilities."
+   },
+   {
+    "title": "Business Continuity",
+    "text": "Design for resilience and disaster recovery, minimizing downtime and ensuring continuous operations."
+   }
+  ],
+  "ctaLine": "Ready to build a resilient and high-performing IT backbone for your business?",
+  "ctaLabel": "Upgrade Your Infrastructure Today",
+  "meta": {
+   "title": "IT-Infrastructure | Qudragen",
+   "description": "Future-proof your business with Qudragen’s IT infrastructure design & implementation, network, servers, cloud, smart classrooms, audits, and performance optimization."
+  }
+ },
+ {
+  "slug": "cloud-solutions",
+  "nav": "Cloud Solutions",
+  "title": "Cloud Solutions",
+  "homeTitle": "Secure Cloud Solutions",
+  "homeText": "Seamless cloud migration, modernization, and secure managed hosting across AWS, Azure, GCP. We ensure strong security for your cloud journey.",
+  "intro": [
+   "At QudraGen, we enable businesses to seamlessly transition to the cloud, scale rapidly, and innovate without limits. Whether you're migrating legacy systems, modernizing applications, or building cloud-native architectures, our certified cloud experts deliver end-to-end cloud solutions across leading platforms, Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), and more.",
+   "Our mission? To help you embrace digital transformation with a cloud environment that’s secure, agile, cost-efficient, and future-ready."
+  ],
+  "offersHeading": "Key Offerings",
+  "groups": [
+   {
+    "title": null,
+    "items": [
+     {
+      "title": "Cloud Migration Strategy & Execution",
+      "text": "Seamless transition of applications, data, and infrastructure to the cloud."
+     },
+     {
+      "title": "Managed Cloud Hosting",
+      "text": "Proactive monitoring, management, and optimization of your cloud resources 24/7."
+     },
+     {
+      "title": "Cost Optimization & Governance",
+      "text": "Strategies to maximize cloud ROI and establish effective cloud governance policies."
+     },
+     {
+      "title": "Cloud Modernization",
+      "text": "Re-architecting and optimizing existing applications for cloud-native environments."
+     },
+     {
+      "title": "Cloud Security & Compliance",
+      "text": "Implementing robust security controls, identity management, and ensuring regulatory adherence in the cloud."
+     },
+     {
+      "title": "Hybrid & Multi-Cloud Solutions",
+      "text": "Designing and implementing flexible architectures that combine on-premise, private, and public clouds."
+     }
+    ]
+   }
+  ],
+  "benefits": [
+   {
+    "title": "Increased Agility & Scalability",
+    "text": "Rapidly deploy resources and scale operations up or down as business demands change."
+   },
+   {
+    "title": "Global Reach & Performance",
+    "text": "Deliver applications closer to your users with improved latency and availability."
+   },
+   {
+    "title": "Reduced Operational Costs",
+    "text": "Optimize infrastructure spending and shift from CapEx to OpEx models."
+   },
+   {
+    "title": "Innovation Acceleration",
+    "text": "Leverage cutting-edge cloud services to drive new business capabilities and market differentiation."
+   },
+   {
+    "title": "Enhanced Security & Resilience",
+    "text": "Benefit from cloud providers' robust security features and Qudragen's security expertise."
+   },
+   {
+    "title": "Business Continuity",
+    "text": "Implement robust disaster recovery and backup strategies in the cloud."
+   }
+  ],
+  "ctaLine": "Transform your business with the power of the cloud.",
+  "ctaLabel": "Explore Our Cloud Solutions",
+  "meta": {
+   "title": "Cloud Solutions | Qudragen",
+   "description": "Move to the cloud with confidence. Qudragen delivers secure, cost-effective, and scalable cloud migration, modernization, and multi-cloud solutions."
+  }
+ },
+ {
+  "slug": "software-solutions",
+  "nav": "Software Solutions",
+  "title": "Software Solutions & Digital Transformation",
+  "homeTitle": "Software Solutions & Digital Transformation",
+  "homeText": "Custom-built ERP, AI-driven attendance, and industrial logistics management systems. We deliver scalable, integrated software engineered to streamline operations and drive growth.",
+  "intro": [
+   "At QudraGen, we bridge the gap between robust IT infrastructure and operational intelligence. Our Software Solutions are engineered to digitize, automate, and optimize complex business processes for startups, SMEs, and heavy industrial enterprises. From custom-built ERP systems to AI-powered workforce management and rugged logistics controllers, we deliver high-performance software that ensures data-driven decision-making and seamless connectivity. Whether deployed on-premise for maximum control or in the cloud for agile scalability, our solutions are designed to integrate perfectly into your existing ecosystem."
+  ],
+  "offersHeading": "Key Offerings",
+  "groups": [
+   {
+    "title": "Advanced Custom ERP Software",
+    "items": [
+     {
+      "title": "Flexible Deployment",
+      "text": "Deployed on-premise for maximum control or in the cloud for agile scalability, designed to integrate perfectly into your existing ecosystem."
+     },
+     {
+      "title": "Quality & Inventory Management",
+      "text": "Maintain rigorous standards with automated inspection reports and achieve 100% stock visibility with real-time material tracking."
+     },
+     {
+      "title": "Robust API Integration",
+      "text": "Seamless connectivity with third-party software, E-commerce platforms, HR systems, and IoT devices."
+     },
+     {
+      "title": "Planning & Production",
+      "text": "Optimize resource allocation with real-time monitoring, BOM management, and capacity planning."
+     },
+     {
+      "title": "Unified Finance & CRM",
+      "text": "Simplify accounting with cost-center tracking and enhance customer satisfaction through streamlined lead and order processing."
+     }
+    ]
+   },
+   {
+    "title": "Integrated Smart Attendance System",
+    "items": [
+     {
+      "title": "Dual-Technology Verification",
+      "text": "High-speed AI Facial Recognition with anti-spoofing protection paired with BLE Proximity Technology for automatic check-in/out via smartphones or wearables."
+     },
+     {
+      "title": "Seamless Payroll & ERP Integration",
+      "text": "Secure APIs connect attendance data directly to your Payroll and HRMS platforms, eliminating manual entry and errors."
+     },
+     {
+      "title": "Unified Management Platform",
+      "text": "A centralized dashboard for shift rostering, overtime calculations, and multi-location tracking."
+     },
+     {
+      "title": "Enterprise-Grade Security",
+      "text": "Encrypted biometric data storage and role-based access management to ensure compliance-ready data protection."
+     }
+    ]
+   },
+   {
+    "title": "Logistics & Congestion Management Solution",
+    "items": [
+     {
+      "title": "Rugged Industrial Controller",
+      "text": "Heavy-duty, weather-resistant hardware designed to perform in extreme environments like mines and factories."
+     },
+     {
+      "title": "Smart Scheduling",
+      "text": "Time-slot allocation for transport, dispatch planning, and dock/bay management to eliminate bottlenecks."
+     },
+     {
+      "title": "Automated Logistics Software",
+      "text": "Real-time vehicle tracking, automated gate management, and queue optimization to improve site throughput."
+     },
+     {
+      "title": "Safety & Compliance",
+      "text": "Digital movement logs, restricted zone monitoring, and weighbridge integration to ensure 100% operational safety and audit readiness."
+     }
+    ]
+   }
+  ],
+  "benefits": [
+   {
+    "title": "Operational Efficiency",
+    "text": "Eliminate manual bottlenecks and streamline workflows through intelligent automation."
+   },
+   {
+    "title": "Enhanced Security",
+    "text": "Secure deployment options (Cloud/On-Premise) with encrypted data architecture and role-based controls."
+   },
+   {
+    "title": "Scalable & Customizable",
+    "text": "Software that grows with your business, tailored to the specific needs of your industry sector."
+   },
+   {
+    "title": "Seamless Integration",
+    "text": "Designed to work in harmony with your current IT infrastructure and third-party applications."
+   },
+   {
+    "title": "Data-Driven Insights",
+    "text": "Real-time analytics and customizable dashboards for faster, smarter decision-making."
+   },
+   {
+    "title": "Mission-Critical Reliability",
+    "text": "Robust software and hardware engineered for high-availability in demanding environments."
+   }
+  ],
+  "ctaLine": "Ready to digitalize your operations with smart, scalable software?",
+  "ctaLabel": "Start your Digital transformation",
+  "meta": {
+   "title": "Software Solutions | Qudragen",
+   "description": "Outsource your workforce needs with Qudragen, skilled IT talent, unskilled labor, security personnel, flexible staffing models, and compliance support."
+  }
+ },
+ {
+  "slug": "cybersecurity-services",
+  "nav": "Cybersecurity Services",
+  "title": "Cybersecurity Services",
+  "homeTitle": "Cybersecurity Services",
+  "homeText": "Protect your enterprise with QudraGen's security experts. We offer MDR/XDR, vulnerability assessments, incident response, and advanced security solutions.",
+  "intro": [
+   "In today's interconnected world, cybersecurity is not just a feature, it's a foundational necessity. QudraGen's Cybersecurity Services are built on a security-first delivery model, providing comprehensive protection against the ever-evolving threat landscape. Our certified cybersecurity experts offer a full spectrum of services, from proactive threat detection and vulnerability management to rapid incident response and ongoing security controls. We implement cutting-edge solutions like Firewall, Unified Threat Management (UTM), Managed Detection and Response (MDR), Extended Detection and Response (XDR), Zero Trust Architecture (ZTA), and Data Loss Prevention (DLP) to safeguard your critical assets and ensure business continuity."
+  ],
+  "offersHeading": "Key Offerings",
+  "groups": [
+   {
+    "title": null,
+    "items": [
+     {
+      "title": "Managed Detection & Response",
+      "text": "24/7 threat monitoring, detection, and rapid response to sophisticated cyberattacks."
+     },
+     {
+      "title": "Incident Response & Forensics",
+      "text": "Swift and effective handling of security breaches, minimizing damage and ensuring recovery."
+     },
+     {
+      "title": "Firewall & UTM Management",
+      "text": "Configuration, monitoring, and optimization of network security devices."
+     },
+     {
+      "title": "Data Loss Prevention (DLP)",
+      "text": "Solutions to prevent sensitive data from leaving your organization's control."
+     },
+     {
+      "title": "Vulnerability Assessments & Penetration Testing",
+      "text": "Proactive identification and remediation of security weaknesses in your systems and applications."
+     },
+     {
+      "title": "Security Architecture & Consulting",
+      "text": "Designing robust security frameworks and providing expert guidance on security best practices."
+     },
+     {
+      "title": "Zero Trust Architecture (ZTA) Implementation",
+      "text": "Building a security model based on the principle of \"never trust, always verify.\""
+     },
+     {
+      "title": "Security Awareness Training",
+      "text": "Educating your employees to be your first line of defense against cyber threats."
+     }
+    ]
+   }
+  ],
+  "benefits": [
+   {
+    "title": "Proactive Threat Defense",
+    "text": "Minimize the risk of breaches with continuous monitoring and rapid response."
+   },
+   {
+    "title": "Expert-Led Protection",
+    "text": "Leverage the knowledge of certified cybersecurity professionals."
+   },
+   {
+    "title": "Reduced Business Risk",
+    "text": "Protect sensitive data, intellectual property, and critical operations from cyberattacks."
+   },
+   {
+    "title": "Enhanced Reputation",
+    "text": "Build trust with customers and partners by demonstrating a strong security posture."
+   },
+   {
+    "title": "Regulatory Compliance",
+    "text": "Achieve and maintain compliance with industry-specific security standards."
+   },
+   {
+    "title": "Cost-Effective Security",
+    "text": "Optimize security investments with tailored solutions and managed services."
+   }
+  ],
+  "ctaLine": "Secure your business against evolving threats.",
+  "ctaLabel": "Protect Your Enterprise Today",
+  "meta": {
+   "title": "Cybersecurity Services | Qudragen",
+   "description": "Secure your enterprise with Qudragen’s 24/7 cybersecurity services, MDR, XDR, DLP, ZTA, vulnerability assessments, firewalls, and incident response."
+  }
+ },
+ {
+  "slug": "manpower-outsourcing",
+  "nav": "Manpower Outsourcing",
+  "title": "Manpower Outsourcing",
+  "homeTitle": "Manpower Outsourcing",
+  "homeText": "QudraGen provides reliable, trained manpower: skilled technical experts, unskilled labor, and 24x7 security personnel for operational efficiency.",
+  "intro": [
+   "QudraGen's Manpower Outsourcing services provide flexible, reliable, and highly trained personnel to meet your diverse operational needs. We specialize in delivering a workforce across various sectors, including skilled technical experts, efficient unskilled labor, and dedicated 24x7 security personnel. Our comprehensive workforce solutions are designed to enhance your operational efficiency, ensure compliance with labor regulations, and provide you with the peace of mind that comes from having the right talent in place, precisely when you need it. We handle the complexities of recruitment, training, and management, allowing you to focus on your core business objectives."
+  ],
+  "offersHeading": "Key Offerings",
+  "groups": [
+   {
+    "title": null,
+    "items": [
+     {
+      "title": "Skilled Manpower",
+      "text": "Provision of experienced IT professionals, developers, network engineers, cybersecurity analysts, and project managers."
+     },
+     {
+      "title": "Flexible Staffing Models",
+      "text": "Short-term, long-term, project-based, or permanent staffing solutions tailored to your requirements."
+     },
+     {
+      "title": "Training & Development",
+      "text": "Ongoing training for personnel to maintain high standards and adapt to evolving industry needs."
+     },
+     {
+      "title": "Unskilled Labor Solutions",
+      "text": "Reliable and efficient workforce for general operational support across various industries."
+     },
+     {
+      "title": "Recruitment & Vetting",
+      "text": "Rigorous screening, background checks, and skill assessments to ensure top-tier talent."
+     },
+     {
+      "title": "Compliance Management",
+      "text": "Ensuring all outsourced personnel adhere to labor laws and industry regulations."
+     }
+    ]
+   }
+  ],
+  "benefits": [
+   {
+    "title": "Operational Efficiency",
+    "text": "Streamline your operations with readily available and well-trained staff."
+   },
+   {
+    "title": "Access to Specialized Talent",
+    "text": "Gain access to a pool of highly skilled professionals without the challenges of direct hiring."
+   },
+   {
+    "title": "Enhanced Security",
+    "text": "Ensure the safety of your premises and assets with professional security personnel."
+   },
+   {
+    "title": "Cost Savings",
+    "text": "Reduce recruitment costs, payroll overheads, and benefits administration."
+   },
+   {
+    "title": "Reduced Administrative Burden",
+    "text": "We manage HR, payroll, and compliance for the outsourced workforce."
+   },
+   {
+    "title": "Flexibility & Scalability",
+    "text": "Easily scale your workforce up or down based on project demands or seasonal needs."
+   },
+   {
+    "title": "Focus on Core Business",
+    "text": "Free up internal resources to concentrate on strategic initiatives and growth."
+   }
+  ],
+  "ctaLine": "Optimize your workforce and enhance operational efficiency.",
+  "ctaLabel": "Discover Our Manpower Solutions",
+  "meta": {
+   "title": "Manpower Outsourcing | Qudragen",
+   "description": "Outsource your workforce needs with Qudragen, skilled IT talent, unskilled labor, security personnel, flexible staffing models, and compliance support."
+  }
+ },
+ {
+  "slug": "amc-24-7-support-services",
+  "nav": "AMC & 24/7 Support Services",
+  "title": "AMC & 24/7 Support Services",
+  "homeTitle": "AMC & 24/7 Support Services",
+  "homeText": "Ensure uninterrupted operations with our round-the-clock proactive monitoring, support, and maintenance. Our certified professionals guarantee the consistent security and availability of your critical systems.",
+  "intro": [
+   "At QudraGen, we understand that system downtime can be costly and disruptive. Our AMC & 24/7 Support Services are designed to ensure your IT infrastructure operates flawlessly around the clock. Our team of certified professionals provides proactive monitoring, comprehensive support, and routine maintenance, guaranteeing the consistent security, availability, and optimal performance of your systems. With QudraGen managing your IT support, you gain peace of mind, allowing your internal teams to focus on strategic initiatives rather than day-to-day operational challenges."
+  ],
+  "offersHeading": "Key Offerings",
+  "groups": [
+   {
+    "title": null,
+    "items": [
+     {
+      "title": "24x7 Support",
+      "text": "Continuous oversight of your network, servers, applications, and security systems to detect and address issues before they impact operations."
+     },
+     {
+      "title": "Proactive Maintenance & Incident Resolution",
+      "text": "Regular system checks, updates, and patches, combined with rapid response and resolution of IT incidents as per SLAs, to ensure optimal performance, security, and minimal downtime."
+     },
+     {
+      "title": "Asset Management",
+      "text": "Tracking and managing your IT assets for better resource allocation and lifecycle planning."
+     },
+     {
+      "title": "Helpdesk & Technical Support",
+      "text": "Round-the-clock access to certified engineers for immediate assistance with IT issues."
+     },
+     {
+      "title": "Performance Optimization",
+      "text": "Ongoing tuning and adjustments to enhance system efficiency and user experience."
+     },
+     {
+      "title": "Reporting & Analytics",
+      "text": "Regular reports on system performance, security posture, and support activities."
+     }
+    ]
+   }
+  ],
+  "benefits": [
+   {
+    "title": "Maximized Uptime",
+    "text": "Ensure continuous operation of critical systems, minimizing business disruption."
+   },
+   {
+    "title": "Cost Predictability",
+    "text": "Annual Maintenance Contracts provide clear, predictable IT support costs."
+   },
+   {
+    "title": "Reduced Operational Burden",
+    "text": "Offload IT support complexities to a dedicated team of experts."
+   },
+   {
+    "title": "Access to Expertise",
+    "text": "Leverage a team of certified professionals without the overhead of in-house hiring."
+   },
+   {
+    "title": "Enhanced Security Posture",
+    "text": "Proactive monitoring and maintenance help identify and mitigate security risks."
+   },
+   {
+    "title": "Peace of Mind",
+    "text": "Focus on your core business knowing your IT infrastructure is in capable hands."
+   }
+  ],
+  "ctaLine": "Ensure uninterrupted operations and peace of mind.",
+  "ctaLabel": "Get 24X7 Expert Support",
+  "meta": {
+   "title": "AMC & 24/7 Support Services | Qudragen",
+   "description": "Minimize downtime with Qudragen’s AMC & 24/7 support, real-time monitoring, proactive maintenance, helpdesk, performance tuning, and asset management."
+  }
+ }
+]

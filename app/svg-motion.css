@@ -1,0 +1,126 @@
+/* ============================================================
+   SVG MOTION SYSTEM
+   The site's visual language is drawn, not photographed. These
+   keyframes drive every diagram: packets that travel real paths,
+   links that flow, nodes that breathe, perimeters that pulse.
+   All of it collapses under prefers-reduced-motion at the end.
+   ============================================================ */
+
+/* A dot riding an actual path. The path string is handed in per
+   element as offset-path, so geometry lives with the drawing. */
+@keyframes qg-travel {
+  from { offset-distance: 0%; }
+  to   { offset-distance: 100%; }
+}
+.qg-packet {
+  offset-rotate: 0deg;
+  animation: qg-travel var(--travel, 4.5s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Same, but the dot dies before it arrives. Used for probes that
+   get stopped at a security perimeter. */
+@keyframes qg-travel-stop {
+  0%   { offset-distance: 0%;  opacity: 0; }
+  12%  { opacity: 1; }
+  72%  { opacity: 1; }
+  88%  { offset-distance: 86%; opacity: 0; }
+  100% { offset-distance: 86%; opacity: 0; }
+}
+.qg-probe {
+  offset-rotate: 0deg;
+  animation: qg-travel-stop var(--travel, 3.2s) ease-in infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Link flow: a dashed stroke crawling along its own direction. */
+@keyframes qg-dash { to { stroke-dashoffset: var(--dash-end, -28); } }
+.qg-flow {
+  stroke-dasharray: var(--dash, 3 9);
+  animation: qg-dash var(--flow, 1.6s) linear infinite;
+}
+
+/* Expanding ring from a node or a perimeter. */
+@keyframes qg-ring {
+  0%   { transform: scale(0.55); opacity: 0.5; }
+  70%  { opacity: 0; }
+  100% { transform: scale(1.7);  opacity: 0; }
+}
+.qg-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: qg-ring var(--ring, 3.4s) cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Slow opacity breathing for background nodes and grid cells. */
+@keyframes qg-breathe {
+  0%, 100% { opacity: var(--lo, 0.22); }
+  50%      { opacity: var(--hi, 0.7); }
+}
+.qg-breathe {
+  animation: qg-breathe var(--breathe, 4s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* A status LED blinking in a rack. Sharper than breathe. */
+@keyframes qg-led {
+  0%, 44%  { opacity: 0.16; }
+  50%, 70% { opacity: 1; }
+  76%,100% { opacity: 0.16; }
+}
+.qg-led { animation: qg-led var(--led, 2.6s) steps(1, end) infinite; animation-delay: var(--delay, 0s); }
+
+/* A read head sweeping down a rack or across a board. */
+@keyframes qg-sweep {
+  0%        { transform: translateY(0);               opacity: 0; }
+  8%, 72%   { opacity: 1; }
+  100%      { transform: translateY(var(--sweep-to, 150px)); opacity: 0; }
+}
+.qg-sweep {
+  transform-box: fill-box;
+  animation: qg-sweep var(--sweep, 4.2s) cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* A stroke drawing itself, then clearing, forever. For waveforms. */
+@keyframes qg-trace {
+  0%        { stroke-dashoffset: var(--len, 1000); }
+  55%, 70%  { stroke-dashoffset: 0; }
+  100%      { stroke-dashoffset: calc(var(--len, 1000) * -1); }
+}
+.qg-trace {
+  stroke-dasharray: var(--len, 1000);
+  animation: qg-trace var(--trace, 5s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Slow rotation for scan arcs. */
+@keyframes qg-spin { to { transform: rotate(360deg); } }
+.qg-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: qg-spin var(--spin, 22s) linear infinite;
+}
+
+/* Vertical bob for floating blocks. */
+@keyframes qg-bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(var(--bob-to, -7px)); }
+}
+.qg-bob {
+  transform-box: fill-box;
+  animation: qg-bob var(--bob, 5s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .qg-packet, .qg-probe, .qg-flow, .qg-ring, .qg-breathe,
+  .qg-led, .qg-sweep, .qg-trace, .qg-spin, .qg-bob {
+    animation: none !important;
+  }
+  .qg-packet, .qg-probe { offset-distance: 62%; }
+  .qg-ring { opacity: 0.18; }
+  .qg-trace { stroke-dashoffset: 0; }
+  .qg-sweep { opacity: 0.5; }
+}
