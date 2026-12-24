@@ -67,7 +67,7 @@ export function EnquiryForm({ id, fields, consents, subject, to, whatsapp }: { i
       })}
       {consents.map((c, i) => (
         <div key={c.text} className="sm:col-span-2">
-          <label className="flex cursor-pointer gap-3.5 text-[1rem] leading-normal"><input type="checkbox" name={`consent${i}`} required aria-invalid={!!err[`consent${i}`]} aria-describedby={err[`consent${i}`] ? `consent${i}-e` : undefined} className="mt-0.5 h-[22px] w-[22px] shrink-0 accent-accent" /><span>{c.text}{c.link && <> <Link href={c.link.href} target="_blank" className="text-accent underline underline-offset-[3px]">{c.link.label}</Link>.</>}</span></label>
+          <label className="flex cursor-pointer gap-3.5 text-[1rem] leading-normal"><input type="checkbox" name={`consent${i}`} required={!c.optional} aria-invalid={!!err[`consent${i}`]} aria-describedby={err[`consent${i}`] ? `consent${i}-e` : undefined} className="mt-0.5 h-[22px] w-[22px] shrink-0 accent-accent" /><span>{c.text}{c.optional && <span className="dim"> (optional)</span>}{c.link && <> <Link href={c.link.href} target="_blank" className="text-accent underline underline-offset-[3px]">{c.link.label}</Link>.</>}</span></label>
           {err[`consent${i}`] && <p id={`consent${i}-e`} className="mt-2 text-[.95rem] text-[#a3211a]">{err[`consent${i}`]}</p>}
         </div>
       ))}

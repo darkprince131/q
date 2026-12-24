@@ -62,7 +62,7 @@ export async function POST(request: Request) {
   const email = value(form.fields.find((f) => f.type === "email")!.name);
   const text = [
     ...form.fields.map((f) => `${f.label}: ${value(f.name) || "(not given)"}`),
-    ...form.consents.map((c) => `Agreed: ${[c.text, c.link?.label].filter(Boolean).join(" ")}`),
+    ...form.consents.map((c, i) => `${data[`consent${i}`] ? "Agreed" : "NOT agreed"}: ${[c.text, c.link?.label].filter(Boolean).join(" ")}`),
     "",
     `Sent from ${SITE.url} on ${new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST`,
   ].join("\n");

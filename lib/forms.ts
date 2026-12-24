@@ -13,7 +13,7 @@ export const FORMS: Record<FormId, { subject: string; fields: Field[]; consents:
       { name: "description", label: "Description", area: true, optional: true },
     ],
     consents: [
-      { text: "I agree to receive reports, articles, event invitations and other updates from Qudragen Consultancy via Email and WhatsApp." },
+      { text: "I agree to receive reports, articles, event invitations and other updates from Qudragen Consultancy via Email and WhatsApp.", optional: true },
       { text: "I have read and accept the", link: { label: "terms and conditions", href: "/terms-and-conditions" } },
     ],
   },
