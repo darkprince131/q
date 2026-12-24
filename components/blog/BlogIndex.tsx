@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { CATS, fmtDate } from "@/lib/format";
-import type { PostCard } from "@/lib/content";
+import type { PostCard } from "@/lib/doc";
 
 export function BlogIndex({ posts }: { posts: PostCard[] }) {
   const [cat, setCat] = useState("all");
@@ -24,7 +24,7 @@ export function BlogIndex({ posts }: { posts: PostCard[] }) {
             return (
               <motion.li key={p.slug} layout="position" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.4 }} className={w ? "lg:col-span-3" : "lg:col-span-2"}>
                 <Link href={`/post/${p.slug}`} className="group block text-ink no-underline">
-                  <div className="panel relative aspect-[3/2] bg-surface-2"><Image src={`/blog/${p.slug}.webp`} alt="" fill priority={i < 2} sizes={w ? "(max-width:768px) 100vw, 620px" : "(max-width:768px) 100vw, 410px"} className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]" /></div>
+                  <div className="panel relative aspect-[3/2] bg-surface-2"><Image src={p.cover} alt="" fill priority={i < 2} sizes={w ? "(max-width:768px) 100vw, 620px" : "(max-width:768px) 100vw, 410px"} className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]" /></div>
                   <p className="dim mt-5 text-[.96rem]">{CATS[p.cat]}, {fmtDate(p.date)}</p>
                   <h2 className={`mt-2 transition-colors group-hover:text-accent ${w ? "text-[1.75rem]" : "text-[1.35rem]"} !leading-[1.2]`}>{p.title}</h2>
                 </Link>

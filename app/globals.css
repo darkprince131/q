@@ -145,3 +145,13 @@ p { text-wrap: pretty; }
   .btn { white-space: normal; padding: .8rem 1.4rem; line-height: 1.25; }
   .btn svg { flex-shrink: 0; }
 }
+
+/* Extras the blog editor can produce. */
+.prose-q { overflow-wrap: break-word; }
+.prose-q figure { margin-block: 2em; }
+.prose-q figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-panel); }
+.prose-q figure[data-size="small"] { max-width: 380px; margin-inline: auto; }
+.prose-q figcaption { margin-top: .7em; font-size: .95rem; line-height: 1.5; color: var(--color-ink-dim); text-align: center; }
+.prose-q blockquote { padding: 1.3em 1.5em; border-radius: var(--radius-panel); background: var(--color-surface-2); color: var(--color-ink); }
+.prose-q hr { margin-block: 2.6em; border: 0; border-top: 2px solid var(--color-line); }
+.prose-q li > ul, .prose-q li > ol { margin-top: .7em; }

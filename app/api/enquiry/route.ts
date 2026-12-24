@@ -1,43 +1,19 @@
 import nodemailer from "nodemailer";
 import { SITE } from "@/lib/content";
 import { FORMS } from "@/lib/forms";
+import { clientIp, limiter, readJson, reply, sameOrigin } from "@/lib/http";
 import { TRAP, validate, type FormId } from "@/lib/validate";
 
 export const runtime = "nodejs";
 
 const MAX_BYTES = 20_000;
-const WINDOW = 10 * 60_000;
-const PER_WINDOW = 5;
-/* Per server instance. Put a shared store or a firewall rule in front if the
-   site ever runs on several instances and draws targeted spam. */
-const hits = new Map<string, number[]>();
-
-function limited(ip: string) {
-  const now = Date.now();
-  if (hits.size > 5000) for (const [k, v] of hits) if (now - v[v.length - 1] > WINDOW) hits.delete(k);
-  const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW);
-  if (recent.length >= PER_WINDOW) return true;
-  hits.set(ip, [...recent, now]);
-  return false;
-}
-
-const reply = (status: number, body: Record<string, unknown>) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
+const limited = limiter(5, 10 * 60_000);
 
 export async function POST(request: Request) {
   /* Only accept posts made from the site's own pages. */
-  const origin = request.headers.get("origin");
-  const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host");
-  if (origin && URL.parse(origin)?.host !== host) return reply(403, { error: "origin" });
-  if (!request.headers.get("content-type")?.startsWith("application/json")) return reply(415, { error: "type" });
-  if (Number(request.headers.get("content-length") ?? 0) > MAX_BYTES) return reply(413, { error: "size" });
-
-  let data: Record<string, unknown>;
-  try {
-    const raw = await request.text();
-    if (raw.length > MAX_BYTES) return reply(413, { error: "size" });
-    data = JSON.parse(raw);
-    if (!data || typeof data !== "object" || Array.isArray(data)) throw new Error("shape");
-  } catch { return reply(400, { error: "json" }); }
+  if (!sameOrigin(request)) return reply(403, { error: "origin" });
+  const data = await readJson(request, MAX_BYTES);
+  if (data instanceof Response) return data;
 
   const id = data.form;
   if (typeof id !== "string" || !Object.hasOwn(FORMS, id)) return reply(400, { error: "form" });
@@ -49,8 +25,7 @@ export async function POST(request: Request) {
   const errors = validate(form.fields, form.consents, (n) => data[n]);
   if (Object.keys(errors).length) return reply(422, { errors });
 
-  const ip = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local";
-  if (limited(ip)) return reply(429, { error: "rate" });
+  if (limited(clientIp(request))) return reply(429, { error: "rate" });
 
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, ENQUIRY_TO, ENQUIRY_FROM } = process.env;
   if (!SMTP_HOST) {

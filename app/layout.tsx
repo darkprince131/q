@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { DM_Sans } from "next/font/google";
 import "./globals.css";
 import { MotionRoot } from "@/components/motion/MotionRoot";
+import { SiteOnly } from "@/components/layout/SiteOnly";
 import { Nav } from "@/components/layout/Nav";
 import { BANNER_BOOT } from "@/lib/announcement";
 import { Footer } from "@/components/layout/Footer";
@@ -26,9 +27,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: BANNER_BOOT }} />
         <a href="#main" className="btn btn-main fixed left-4 top-4 z-[70] -translate-y-24 focus:translate-y-0">Skip to content</a>
         <MotionRoot>
-        <Nav services={SERVICES.map(({ slug, nav }) => ({ slug, nav }))} />
+        <SiteOnly><Nav services={SERVICES.map(({ slug, nav }) => ({ slug, nav }))} /></SiteOnly>
         {children}
-        <Footer />
+        <SiteOnly><Footer /></SiteOnly>
         </MotionRoot>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
       </body>

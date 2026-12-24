@@ -1,10 +1,10 @@
 import servicesJson from "./services.json";
 import partnersJson from "./partners.json";
-import postsJson from "./posts.json";
 import metaJson from "./meta.json";
 
 /* All copy below comes from www.qudragen.com. JSON files are generated
-   from the live pages; edit them there, not in components. */
+   from the live pages; edit them there, not in components. Blog
+   posts are separate: see lib/posts.ts and the editor at /admin. */
 
 export type Item = { title: string; text: string };
 export type Service = {
@@ -12,23 +12,10 @@ export type Service = {
   offersHeading: string; groups: { title: string | null; items: Item[] }[]; benefits: Item[];
   ctaLine: string; ctaLabel: string; meta: { title: string; description: string };
 };
-export type Run = [string, boolean, boolean, string | null];
-export type Block = { t: string; r?: Run[]; items?: Run[][] };
-export type Post = {
-  slug: string; title: string; date: string; description: string; author: string; min: number;
-  cat: string; tags: string[]; blocks: Block[]; w: number; h: number; cta: string;
-};
 
 export const SERVICES = servicesJson as Service[];
 export const PARTNERS = partnersJson;
-export const POSTS = postsJson as unknown as Post[];
 export const META = metaJson;
-
-/** Card-sized post without the article body, safe to send to the client. */
-export type PostCard = Omit<Post, "blocks">;
-export const POST_CARDS: PostCard[] = POSTS.map(({ blocks: _b, ...p }) => p);
-
-export { CATS, fmtDate } from "./format";
 
 export const servicePhoto = (slug: string, n: 1 | 2 = 1) => `/photo/${slug}-${n}.webp`;
 
